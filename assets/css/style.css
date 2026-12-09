@@ -424,7 +424,9 @@ nav.scrolled {
    HERO SECTION
    ===================================================== */
 .hero {
-    height: 100vh;
+    min-height: 100vh;
+    padding: 7rem 0 4rem; /* keep the ranking badge clear of the fixed navbar */
+    box-sizing: border-box;
     position: relative;
     display: flex;
     align-items: center;
