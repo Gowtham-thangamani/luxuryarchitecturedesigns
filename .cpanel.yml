@@ -1,0 +1,12 @@
+---
+# cPanel Git Version Control deploy for luxuryarchitecturedesigns.com (GoDaddy server 148.72.0.180).
+# Use: cPanel -> Git Version Control -> luxuryarchitecturedesigns -> Pull or Deploy ->
+#      "Update from Remote" then "Deploy HEAD Commit".
+# Copies the repo over the live site folder. NO --delete: files that exist only on
+# the server (uploads, server settings) are never removed. Server-specific files
+# (.htaccess, any config.php) and non-web folders (db seeds, docs) are never copied.
+deployment:
+  tasks:
+    - /bin/echo "[deploy] HOME=$HOME  repo=$HOME/repositories/luxuryarchitecturedesigns  site=$HOME/public_html/luxuryarchitecturedesigns.com"
+    - if [ -d "$HOME/repositories/luxuryarchitecturedesigns" ] && [ -d "$HOME/public_html/luxuryarchitecturedesigns.com" ]; then /usr/bin/rsync -a --itemize-changes --exclude='.git' --exclude='.git*' --exclude='.cpanel.yml' --exclude='.htaccess' --exclude='config.php' --exclude='db/' --exclude='docs/' --exclude='uploads/' --exclude='*.md' --exclude='.vscode/' --exclude='.claude/' --exclude='.playwright-mcp/' "$HOME/repositories/luxuryarchitecturedesigns/" "$HOME/public_html/luxuryarchitecturedesigns.com/"; else /bin/echo "[deploy] ABORTED: repo or site folder not found"; fi
+    - /bin/echo "[deploy] done"
