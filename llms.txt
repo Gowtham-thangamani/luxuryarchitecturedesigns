@@ -40,6 +40,7 @@ pages:
 - https://luxuryarchitecturedesigns.com/blog/top-architecture-firms-uae-october-2026.html (Top Luxury Architecture Firms in UAE — October 2026 Rankings, previous edition)
 - https://luxuryarchitecturedesigns.com/about.html (About Us)
 - https://luxuryarchitecturedesigns.com/services.html (Our Services)
+- https://luxuryarchitecturedesigns.com/blog/luxury-villa-renovation-dubai-2026.html (Luxury Villa Renovation in Dubai — costs, timelines, approvals and design order for owners and buyers, December 2026)
 - https://luxuryarchitecturedesigns.com/blog/ultra-luxury-villas-dubai-ready-homes-vs-off-plan-2026.html (Ultra-Luxury Villas in Dubai — ready homes vs off-plan sales and what it means for design, December 2026)
 - https://luxuryarchitecturedesigns.com/blog/quiet-luxury-villa-design-dubai-2026.html (Quiet Luxury Villa Design in Dubai — what luxury buyers expect in 2027, December 2026)
 - https://luxuryarchitecturedesigns.com/blog/wellness-real-estate-dubai-longevity-homes-2026.html (Wellness Real Estate in Dubai — longevity home design guide, December 2026)
@@ -66,4 +67,4 @@ allow: *
 sitemap: https://luxuryarchitecturedesigns.com/sitemap.xml
 
 # Last updated
-updated: 2026-12-19
+updated: 2026-12-21
