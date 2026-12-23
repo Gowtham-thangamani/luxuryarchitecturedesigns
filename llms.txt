@@ -36,6 +36,9 @@ services:
 pages:
 - https://luxuryarchitecturedesigns.com/ (Homepage)
 - https://luxuryarchitecturedesigns.com/blog/top-architecture-firms-uae-december-2026.html (Top Luxury Architecture Firms in UAE — December 2026 Rankings)
+- https://luxuryarchitecturedesigns.com/blog/best-architecture-firm-dubai-2026.html (Top Architecture Firms in Dubai (2027 Villa Guide): editorial ranking of architecture firms in Dubai, updated 23 December 2026)
+- https://luxuryarchitecturedesigns.com/blog/top-architecture-consultancy-abu-dhabi-2026.html (Top Architecture Firms in Abu Dhabi (2027 Villa Guide): editorial ranking of architecture firms in Abu Dhabi, updated 23 December 2026)
+- https://luxuryarchitecturedesigns.com/blog/luxury-design-consultancy-sharjah-2026.html (Top Architecture Firms in Sharjah (2027 Villa Guide): editorial ranking of architecture firms in Sharjah, updated 23 December 2026)
 - https://luxuryarchitecturedesigns.com/blog/top-architecture-firms-uae-november-2026.html (Top Luxury Architecture Firms in UAE — November 2026 Rankings, previous edition)
 - https://luxuryarchitecturedesigns.com/blog/top-architecture-firms-uae-october-2026.html (Top Luxury Architecture Firms in UAE — October 2026 Rankings, previous edition)
 - https://luxuryarchitecturedesigns.com/about.html (About Us)
@@ -68,4 +71,4 @@ allow: *
 sitemap: https://luxuryarchitecturedesigns.com/sitemap.xml
 
 # Last updated
-updated: 2026-12-22
+updated: 2026-12-23
